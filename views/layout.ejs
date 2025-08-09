@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="<%= currentLang === 'en' ? 'en' : 'vi' %>">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><%= title %> - HAVIET Foods</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-top">
+                <div class="top-nav">
+                    <div class="search-container">
+                        <input type="text" placeholder="<%= currentLang === 'en' ? 'Search...' : 'Tìm kiếm...' %>" class="search-input">
+                        <button class="search-btn"><i class="fas fa-search"></i></button>
+                    </div>
+                    <a href="/switch-language?lang=<%= currentLang === 'vi' ? 'en' : 'vi' %>&path=<%= req.path %>" class="lang-btn <%= currentLang === 'en' ? 'active' : '' %>">
+                        <i class="fas fa-globe"></i> 
+                        <%= currentLang === 'en' ? 'EN' : 'VI' %>
+                    </a>
+                    <!-- Mobile Menu Toggle moved to header-top -->
+                    <div class="mobile-menu-toggle">
+                        <div class="hamburger">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="header-main">
+                <div class="logo-section">
+                    <div class="logo">
+                        <div class="logo-container">
+                            <a href="<%= currentLang === 'en' ? '/en' : '/' %>">
+                                <img src="/images/logo.jpg" alt="HAVIET FOODS" class="logo-image">
+                            </a>
+                        </div>
+                    </div>
+                    <div class="slogan">
+                        <h2><%= currentLang === 'en' ? 'Food for Health' : 'Thực phẩm vì Sức khỏe' %></h2>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="main-nav">
+        <div class="container">
+            <ul class="nav-menu">
+                <!-- Mobile Close Button -->
+                <div class="mobile-close-btn">
+                    <i class="fas fa-times"></i>
+                </div>
+                
+                <!-- Mobile Primary Navigation -->
+                <div class="mobile-primary-nav">
+                    <li class="nav-item mobile-primary <%= currentPage === 'home' ? 'active' : '' %>">
+                        <a href="<%= currentLang === 'en' ? '/en' : '/' %>">
+                            <i class="fas fa-home"></i>
+                            <%= currentLang === 'en' ? 'Home' : 'Trang chủ' %>
+                        </a>
+                    </li>
+                    <li class="nav-item mobile-primary <%= currentPage === 'contact' ? 'active' : '' %>">
+                        <a href="<%= currentLang === 'en' ? '/en/contact' : '/lien-he' %>">
+                            <i class="fas fa-envelope"></i>
+                            <%= currentLang === 'en' ? 'Contact' : 'Liên hệ' %>
+                        </a>
+                    </li>
+                </div>
+                
+                <li class="nav-item <%= currentPage === 'home' ? 'active' : '' %>">
+                    <a href="<%= currentLang === 'en' ? '/en' : '/' %>"><%= currentLang === 'en' ? 'Home' : 'Trang chủ' %></a>
+                </li>
+                <li class="nav-item <%= currentPage === 'about' ? 'active' : '' %> has-submenu">
+                    <a href="<%= currentLang === 'en' ? '/en/about' : '/gioi-thieu' %>">
+                        <%= currentLang === 'en' ? 'About' : 'Giới thiệu' %>
+                        <i class="fas fa-chevron-down submenu-toggle"></i>
+                    </a>
+                    <ul class="submenu">
+                        <li><a href="<%= currentLang === 'en' ? '/en/about' : '/gioi-thieu' %>"><%= currentLang === 'en' ? 'General Introduction' : 'Giới thiệu Chung' %></a></li>
+                        <li><a href="<%= currentLang === 'en' ? '/en/history' : '/lich-su' %>"><%= currentLang === 'en' ? 'Formation History' : 'Lịch sử Hình thành' %></a></li>
+                        <li><a href="<%= currentLang === 'en' ? '/en/structure' : '/co-cau' %>"><%= currentLang === 'en' ? 'Organizational Structure' : 'Cơ cấu tổ chức' %></a></li>
+                        <li><a href="<%= currentLang === 'en' ? '/en/vision' : '/tam-nhin' %>"><%= currentLang === 'en' ? 'Strategic Vision' : 'Tầm nhìn chiến lược' %></a></li>
+                        <li><a href="<%= currentLang === 'en' ? '/en/policy' : '/chinh-sach' %>"><%= currentLang === 'en' ? 'Quality Policy' : 'Chính sách Chất lượng' %></a></li>
+                    </ul>
+                </li>
+                <li class="nav-item <%= currentPage === 'products' ? 'active' : '' %> has-submenu">
+                    <a href="<%= currentLang === 'en' ? '/en/products' : '/san-pham' %>">
+                        <%= currentLang === 'en' ? 'Products' : 'Sản phẩm' %>
+                        <i class="fas fa-chevron-down submenu-toggle"></i>
+                    </a>
+                    <ul class="submenu">
+                        <li><a href="<%= currentLang === 'en' ? '/en/products/omni' : '/omni' %>">OMNI</a></li>
+                        <li><a href="<%= currentLang === 'en' ? '/en/products/viami' : '/viami' %>">VIAMI</a></li>
+                        <li><a href="<%= currentLang === 'en' ? '/en/products/binh-dan' : '/binh-dan' %>">BÌNH DÂN</a></li>
+                        <li><a href="<%= currentLang === 'en' ? '/en/products/bun-pho' : '/bun-pho' %>">BÚN PHỐ THỊ</a></li>
+                        <li><a href="<%= currentLang === 'en' ? '/en/products/pho-ngon' : '/pho-ngon' %>">PHỞ NGON PHỐ CỔ</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item <%= currentPage === 'news' ? 'active' : '' %> has-submenu">
+                    <a href="<%= currentLang === 'en' ? '/en/news' : '/tin-tuc' %>">
+                        <%= currentLang === 'en' ? 'News' : 'Tin tức' %>
+                        <i class="fas fa-chevron-down submenu-toggle"></i>
+                    </a>
+                    <ul class="submenu">
+                        <li><a href="<%= currentLang === 'en' ? '/en/news/events' : '/tin-tuc-su-kien' %>"><%= currentLang === 'en' ? 'News & Events' : 'Tin tức - Sự kiện' %></a></li>
+                        <li><a href="<%= currentLang === 'en' ? '/en/news/responsibility' : '/trach-nhiem' %>"><%= currentLang === 'en' ? 'Community Responsibility' : 'Trách nhiệm Cộng đồng' %></a></li>
+                        <li><a href="<%= currentLang === 'en' ? '/en/news/media' : '/bao-chi' %>"><%= currentLang === 'en' ? 'Media Corner' : 'Góc Báo chí' %></a></li>
+                        <li><a href="<%= currentLang === 'en' ? '/en/news/culture' : '/van-hoa' %>"><%= currentLang === 'en' ? 'Culinary Culture' : 'Văn hóa Ẩm thực' %></a></li>
+                    </ul>
+                </li>
+                <li class="nav-item <%= currentPage === 'careers' ? 'active' : '' %>">
+                    <a href="<%= currentLang === 'en' ? '/en/careers' : '/tuyen-dung' %>"><%= currentLang === 'en' ? 'Careers' : 'Tuyển dụng' %></a>
+                </li>
+                <li class="nav-item <%= currentPage === 'market' ? 'active' : '' %> has-submenu">
+                    <a href="<%= currentLang === 'en' ? '/en/market' : '/thi-truong' %>">
+                        <%= currentLang === 'en' ? 'Market' : 'Thị Trường' %>
+                        <i class="fas fa-chevron-down submenu-toggle"></i>
+                    </a>
+                    <ul class="submenu">
+                        <li><a href="<%= currentLang === 'en' ? '/en/market/distribution' : '/phan-phoi' %>"><%= currentLang === 'en' ? 'Distribution System' : 'Hệ thống Phân phối' %></a></li>
+                        <li><a href="<%= currentLang === 'en' ? '/en/market/cooperation' : '/hop-tac' %>"><%= currentLang === 'en' ? 'Distribution Cooperation' : 'Hợp tác Phân phối' %></a></li>
+                    </ul>
+                </li>
+                <li class="nav-item <%= currentPage === 'contact' ? 'active' : '' %>">
+                    <a href="<%= currentLang === 'en' ? '/en/contact' : '/lien-he' %>"><%= currentLang === 'en' ? 'Contact' : 'Liên hệ' %></a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="page-wrapper">
+            <%- body %>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>HAVIET FOODS</h3>
+                    <p><%= currentLang === 'en' ? 'HAVIET Food Company Limited' : 'CÔNG TY TNHH LƯƠNG THỰC HÀ VIỆT' %></p>
+                    <p><%= currentLang === 'en' ? 'Address: Km38, National Highway 1A, Phu Yen Commune, Phu Xuyen District, Hanoi, Vietnam' : 'Địa chỉ: Km38, Quốc Lộ 1A, xã Phú Yên, huyện Phú Xuyên, TP. Hà Nội, Việt Nam' %></p>
+                    <p><%= currentLang === 'en' ? 'Phone: (+84.24) 3379 2898' : 'ĐT: (+84.24) 3379 2898' %></p>
+                    <p><%= currentLang === 'en' ? 'Fax: (84.24) 3379 2898' : 'Fax: (84.24) 3379 2898' %></p>
+                    <p>Email: info@havietfoods.vn</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4><%= currentLang === 'en' ? 'Products' : 'Sản phẩm' %></h4>
+                    <ul>
+                        <li><a href="<%= currentLang === 'en' ? '/en/products/omni' : '/omni' %>">OMNI</a></li>
+                        <li><a href="<%= currentLang === 'en' ? '/en/products/viami' : '/viami' %>">VIAMI</a></li>
+                        <li><a href="<%= currentLang === 'en' ? '/en/products/binh-dan' : '/binh-dan' %>">BÌNH DÂN</a></li>
+                        <li><a href="<%= currentLang === 'en' ? '/en/products/pho-ngon' : '/pho-ngon' %>">PHỞ NGON PHỐ CỔ</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4><%= currentLang === 'en' ? 'Information' : 'Thông tin' %></h4>
+                    <ul>
+                        <li><a href="<%= currentLang === 'en' ? '/en/about' : '/gioi-thieu' %>"><%= currentLang === 'en' ? 'About' : 'Giới thiệu' %></a></li>
+                        <li><a href="<%= currentLang === 'en' ? '/en/news' : '/tin-tuc' %>"><%= currentLang === 'en' ? 'News' : 'Tin tức' %></a></li>
+                        <li><a href="<%= currentLang === 'en' ? '/en/careers' : '/tuyen-dung' %>"><%= currentLang === 'en' ? 'Careers' : 'Tuyển dụng' %></a></li>
+                        <li><a href="<%= currentLang === 'en' ? '/en/contact' : '/lien-he' %>"><%= currentLang === 'en' ? 'Contact' : 'Liên hệ' %></a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4><%= currentLang === 'en' ? 'Follow Us' : 'Theo dõi chúng tôi' %></h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 HAVIET FOODS. <%= currentLang === 'en' ? 'All rights reserved.' : 'Tất cả quyền được bảo lưu.' %></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/js/main.js"></script>
+</body>
+</html> 

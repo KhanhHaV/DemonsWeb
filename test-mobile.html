@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mobile Expand Test - HAVIET Foods</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        /* Test page specific styles */
+        .test-content {
+            padding: 20px;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        .test-instructions {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+        .test-instructions h3 {
+            color: var(--primary-color);
+            margin-bottom: 10px;
+        }
+        .test-instructions ul {
+            margin-left: 20px;
+        }
+        .test-instructions li {
+            margin-bottom: 5px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-top">
+                <div class="top-nav">
+                    <div class="search-container">
+                        <input type="text" placeholder="Tìm kiếm..." class="search-input">
+                        <button class="search-btn"><i class="fas fa-search"></i></button>
+                    </div>
+                    <a href="#" class="lang-btn">
+                        <i class="fas fa-globe"></i> 
+                        VI
+                    </a>
+                    <!-- Mobile Menu Toggle moved to header-top -->
+                    <div class="mobile-menu-toggle">
+                        <div class="hamburger">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="header-main">
+                <div class="logo-section">
+                    <div class="logo">
+                        <div class="logo-icon">
+                            <div class="logo-circle">
+                                <span class="logo-text">HAVIET</span>
+                                <span class="logo-subtext">FOODS</span>
+                                <div class="logo-star">★</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="slogan">
+                        <h2>Thực phẩm vì Sức khỏe</h2>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="main-nav">
+        <div class="container">
+            <ul class="nav-menu">
+                <!-- Mobile Close Button -->
+                <div class="mobile-close-btn">
+                    <i class="fas fa-times"></i>
+                </div>
+                
+                <!-- Mobile Primary Navigation -->
+                <div class="mobile-primary-nav">
+                    <li class="nav-item mobile-primary">
+                        <a href="#">
+                            <i class="fas fa-home"></i>
+                            Trang chủ
+                        </a>
+                    </li>
+                    <li class="nav-item mobile-primary">
+                        <a href="#">
+                            <i class="fas fa-envelope"></i>
+                            Liên hệ
+                        </a>
+                    </li>
+                </div>
+                
+                <li class="nav-item">
+                    <a href="#">Trang chủ</a>
+                </li>
+                <li class="nav-item has-submenu">
+                    <a href="#">
+                        Giới thiệu
+                        <i class="fas fa-chevron-down submenu-toggle"></i>
+                    </a>
+                    <ul class="submenu">
+                        <li><a href="#">Giới thiệu Chung</a></li>
+                        <li><a href="#">Lịch sử Hình thành</a></li>
+                        <li><a href="#">Cơ cấu tổ chức</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item has-submenu">
+                    <a href="#">
+                        Sản phẩm
+                        <i class="fas fa-chevron-down submenu-toggle"></i>
+                    </a>
+                    <ul class="submenu">
+                        <li><a href="#">OMNI</a></li>
+                        <li><a href="#">VIAMI</a></li>
+                        <li><a href="#">BÌNH DÂN</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item">
+                    <a href="#">Tin tức</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#">Tuyển dụng</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#">Thị Trường</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#">Liên hệ</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="page-wrapper">
+            <div class="test-content">
+                <h1>Test Mobile Expand Functionality</h1>
+                
+                <div class="test-instructions">
+                    <h3>Hướng dẫn test:</h3>
+                    <ul>
+                        <li>Mở Developer Tools (F12)</li>
+                        <li>Chuyển sang chế độ mobile (Responsive Design Mode)</li>
+                        <li>Chọn kích thước màn hình nhỏ hơn 768px (ví dụ: iPhone)</li>
+                        <li>Click vào phần logo và slogan (header-main) để mở rộng</li>
+                        <li>Logo và slogan sẽ di chuyển lên trên thanh language và menu</li>
+                        <li>Click vào nút mũi tên lên để thu gọn lại</li>
+                    </ul>
+                </div>
+                
+                <p>Chức năng này cho phép người dùng mobile mở rộng phần header để xem logo và slogan rõ ràng hơn, sau đó có thể thu gọn lại để tiết kiệm không gian.</p>
+                
+                <h3>Tính năng:</h3>
+                <ul>
+                    <li>Click để mở rộng header trên mobile</li>
+                    <li>Logo và slogan di chuyển lên trên</li>
+                    <li>Nút thu gọn xuất hiện khi mở rộng</li>
+                    <li>Animation mượt mà</li>
+                    <li>Chỉ hoạt động trên màn hình mobile (≤768px)</li>
+                </ul>
+            </div>
+        </div>
+    </main>
+
+    <script src="/js/main.js"></script>
+</body>
+</html> 

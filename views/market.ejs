@@ -1,0 +1,152 @@
+<%- include('partials/header') %>
+
+<!-- Market Page -->
+<section class="market-page">
+    <div class="container">
+        <div class="section-header">
+            <h1>Thị Trường</h1>
+        </div>
+        
+        <div class="market-content">
+            <div class="market-section">
+                <h2>Hệ thống Phân phối</h2>
+                <div class="distribution-info">
+                    <div class="distribution-item">
+                        <i class="fas fa-store"></i>
+                        <h3>Siêu thị</h3>
+                        <p>Phân phối tại các chuỗi siêu thị lớn như Big C, Co.opmart, Lotte Mart, Aeon Mall...</p>
+                    </div>
+                    
+                    <div class="distribution-item">
+                        <i class="fas fa-shopping-cart"></i>
+                        <h3>Cửa hàng tiện lợi</h3>
+                        <p>Hiện diện tại các cửa hàng tiện lợi Circle K, FamilyMart, 7-Eleven...</p>
+                    </div>
+                    
+                    <div class="distribution-item">
+                        <i class="fas fa-truck"></i>
+                        <h3>Đại lý phân phối</h3>
+                        <p>Mạng lưới đại lý phân phối rộng khắp 63 tỉnh thành</p>
+                    </div>
+                    
+                    <div class="distribution-item">
+                        <i class="fas fa-globe"></i>
+                        <h3>Thị trường quốc tế</h3>
+                        <p>Xuất khẩu sang các thị trường Mỹ, Châu Âu, Châu Á</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="market-section">
+                <h2>Hợp tác Phân phối</h2>
+                <div class="partnership-content">
+                    <div class="partnership-info">
+                        <h3>Đối tác chiến lược</h3>
+                        <p>HAVIET FOODS tự hào là đối tác tin cậy của nhiều doanh nghiệp lớn trong và ngoài nước. Chúng tôi cam kết mang đến những sản phẩm chất lượng cao với giá cả cạnh tranh.</p>
+                        
+                        <div class="partnership-benefits">
+                            <h4>Lợi ích khi hợp tác:</h4>
+                            <ul>
+                                <li>Sản phẩm chất lượng cao, đạt chuẩn quốc tế</li>
+                                <li>Giá cả cạnh tranh, ổn định</li>
+                                <li>Dịch vụ hậu mãi tốt</li>
+                                <li>Hỗ trợ marketing và quảng cáo</li>
+                                <li>Giao hàng nhanh chóng, đúng hẹn</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="partnership-form">
+                        <h3>Đăng ký hợp tác</h3>
+                        <form class="partnership-form">
+                            <div class="form-group">
+                                <label for="company">Tên công ty *</label>
+                                <input type="text" id="company" name="company" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="contact-person">Người liên hệ *</label>
+                                <input type="text" id="contact-person" name="contact-person" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="partnership-email">Email *</label>
+                                <input type="email" id="partnership-email" name="email" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="partnership-phone">Số điện thoại *</label>
+                                <input type="tel" id="partnership-phone" name="phone" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="business-type">Loại hình kinh doanh</label>
+                                <select id="business-type" name="business-type">
+                                    <option value="">Chọn loại hình</option>
+                                    <option value="supermarket">Siêu thị</option>
+                                    <option value="convenience">Cửa hàng tiện lợi</option>
+                                    <option value="wholesale">Bán buôn</option>
+                                    <option value="retail">Bán lẻ</option>
+                                    <option value="export">Xuất khẩu</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="partnership-message">Nội dung hợp tác</label>
+                                <textarea id="partnership-message" name="message" rows="4"></textarea>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary">Gửi yêu cầu hợp tác</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="market-section">
+                <h2>Thị trường mục tiêu</h2>
+                <div class="target-markets">
+                    <div class="market-item">
+                        <img src="/images/market-vietnam.jpg" alt="Thị trường Việt Nam">
+                        <div class="market-content">
+                            <h3>Thị trường Việt Nam</h3>
+                            <p>Thị trường nội địa với 97 triệu dân, nhu cầu tiêu thụ mì ăn liền cao</p>
+                            <ul>
+                                <li>Thị phần lớn tại miền Bắc</li>
+                                <li>Mạng lưới phân phối rộng khắp</li>
+                                <li>Thương hiệu được tin cậy</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="market-item">
+                        <img src="/images/market-asia.jpg" alt="Thị trường Châu Á">
+                        <div class="market-content">
+                            <h3>Thị trường Châu Á</h3>
+                            <p>Xuất khẩu sang các nước Đông Nam Á và Đông Á</p>
+                            <ul>
+                                <li>Thị trường Lào, Campuchia</li>
+                                <li>Thị trường Trung Quốc, Hàn Quốc</li>
+                                <li>Đáp ứng tiêu chuẩn quốc tế</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="market-item">
+                        <img src="/images/market-europe.jpg" alt="Thị trường Châu Âu">
+                        <div class="market-content">
+                            <h3>Thị trường Châu Âu</h3>
+                            <p>Xuất khẩu sang các nước EU với tiêu chuẩn cao</p>
+                            <ul>
+                                <li>Đạt chứng nhận HACCP, ISO</li>
+                                <li>Thị trường Đức, Pháp, Anh</li>
+                                <li>Chất lượng đạt chuẩn EU</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<%- include('partials/footer') %> 

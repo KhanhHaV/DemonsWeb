@@ -1,0 +1,39 @@
+This directory should contain the following images:
+
+Hero background: hero-bg.jpg
+Product images:
+- omni-tom-chanh.jpg
+- omni-bo-cay.jpg
+- omni-xao-kho.jpg
+- omni-lau-thai.jpg
+- omni-bo-ham.jpg
+- omni-kitchen.jpg
+- omni-chao.jpg
+- viami-tom-chua-cay.jpg
+- viami-pho-ga.jpg
+- mi-tom-ga.jpg
+- mi-kraft.jpg
+- mi-lau.jpg
+- mi-can.jpg
+- bun-pho-thi.jpg
+- pho-bat.jpg
+- pho-goi.jpg
+- pho-sach.jpg
+- pho-tron.jpg
+
+News images:
+- news-1.jpg
+- news-2.jpg
+- news-3.jpg
+- news-4.jpg
+- news-5.jpg
+- news-featured-1.jpg
+- news-featured-2.jpg
+- news-featured-3.jpg
+
+Market images:
+- market-vietnam.jpg
+- market-asia.jpg
+- market-europe.jpg
+
+Please add appropriate images for your website. 
